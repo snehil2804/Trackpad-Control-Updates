@@ -1,9 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Trackpad Control Updates</title>
-        <link>https://snehil2804.github.io/Trackpad-Control-Updates/appcast.xml</link>
-        <description>Signed Sparkle 2 updates for Trackpad Control for macOS.</description>
-        <language>en</language>
+        <title>Trackpad-Control</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Tue, 08 Dec 2026 22:43:09 +0530</pubDate>
+            <link>https://snehil2804.github.io/Trackpad-Control-Updates/</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.0/Trackpad-Control-1.0.0.zip" length="4158103" type="application/octet-stream" sparkle:edSignature="6OVD/awEvGQ3RRgIT4VxDYfYdpPGbLbD4GmokjhqeeWOv/WJtq4CxlT3+9ttd7wOeJ8h1SRXB7nlL+b3HGJMDw=="/>
+        </item>
     </channel>
 </rss>
