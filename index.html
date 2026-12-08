@@ -6,13 +6,14 @@
   <title>Trackpad Control — macOS Updates &amp; Download</title>
   <style>
     :root {
-      color-scheme: light dark;
+      color-scheme: dark light;
       --bg: #0f1116;
       --card: rgba(255, 255, 255, 0.06);
       --border: rgba(255, 255, 255, 0.14);
       --text: #f3f5f9;
       --muted: #9aa4b2;
       --accent: #0a84ff;
+      --accent-hover: #2492ff;
     }
     @media (prefers-color-scheme: light) {
       :root {
@@ -23,6 +24,7 @@
         --muted: #4b5563;
       }
     }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 48px 20px;
@@ -38,22 +40,54 @@
       border-radius: 18px;
       padding: 28px;
       backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
       margin-bottom: 20px;
     }
-    h1 { margin-top: 0; font-size: 28px; letter-spacing: -0.02em; }
-    h2 { font-size: 17px; margin-top: 0; }
+    h1 { margin: 0 0 10px; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { font-size: 17px; margin: 0 0 12px; }
     p, li { color: var(--muted); }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
-    .btn {
+    ol { margin: 0; padding-left: 20px; }
+    li + li { margin-top: 8px; }
+    a { color: var(--accent); }
+    .status-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 0;
+    }
+    .badge {
       display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(128, 128, 128, 0.16);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       padding: 10px 18px;
       border-radius: 10px;
       font-weight: 600;
       text-decoration: none;
       font-size: 14px;
+      transition: background 0.15s ease, border-color 0.15s ease;
     }
     .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
     .btn-secondary { border: 1px solid var(--border); color: var(--text); }
+    .btn-secondary:hover { border-color: rgba(255, 255, 255, 0.28); }
+    .hidden { display: none; }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 12.5px;
@@ -62,6 +96,12 @@
       background: rgba(128, 128, 128, 0.16);
       color: var(--text);
     }
+    @media (max-width: 540px) {
+      body { padding: 28px 14px; }
+      .card { padding: 20px; border-radius: 14px; }
+      h1 { font-size: 24px; }
+      .btn { width: 100%; }
+    }
   </style>
 </head>
 <body>
@@ -69,9 +109,14 @@
     <div class="card">
       <h1>Trackpad Control</h1>
       <p>Native Force Touch trackpad zone controller and automatic Sparkle 2 update channel for macOS (Apple Silicon &amp; Universal).</p>
-      <p><strong>Latest Release:</strong> <code>LATEST_VERSION_PLACEHOLDER</code></p>
+      <div class="status-row">
+        <strong>Latest Release:</strong>
+        <span id="latest-version" class="badge">First release coming soon</span>
+      </div>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/snehil2804/Trackpad-Control-Updates/releases">Download Latest DMG &amp; ZIP</a>
+        <a id="download-latest-btn" class="btn btn-primary" href="https://github.com/snehil2804/Trackpad-Control-Updates/releases">Download Latest DMG &amp; ZIP</a>
+        <a id="download-dmg-btn" class="btn btn-secondary hidden" href="#">Download .dmg</a>
+        <a id="download-zip-btn" class="btn btn-secondary hidden" href="#">Download .zip</a>
         <a class="btn btn-secondary" href="./appcast.xml">Sparkle Appcast XML</a>
       </div>
     </div>
@@ -79,18 +124,86 @@
     <div class="card">
       <h2>First-Time Installation (Free Ad-Hoc Build)</h2>
       <ol>
-        <li>Download <code>Trackpad-Control.dmg</code> from <a href="https://github.com/snehil2804/Trackpad-Control-Updates/releases">GitHub Releases</a> and drag <strong>Trackpad Control</strong> to <strong>Applications</strong>.</li>
+        <li>Download <code>Trackpad-Control.dmg</code> from <a id="releases-inline-link" href="https://github.com/snehil2804/Trackpad-Control-Updates/releases">GitHub Releases</a> and drag <strong>Trackpad Control</strong> to <strong>Applications</strong>.</li>
         <li>If macOS Gatekeeper blocks first launch (because no paid Apple Developer ID certificate is used), open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
         <li>Grant <strong>Accessibility</strong> permission when prompted so edge scrolling isolation and keyboard shortcuts function properly.</li>
         <li><em>Note on updates:</em> With free ad-hoc signing, macOS may require re-toggling Accessibility permission after installing an update because the binary hash changes across builds.</li>
       </ol>
     </div>
-
-    <div class="card">
-      <h2>Automatic Update Verification</h2>
-      <p>All update archives delivered via this feed are cryptographically signed with Sparkle EdDSA (Ed25519) key:</p>
-      <p><code>eopOGsG5C69xxUzj6wqpgtSO0MbM7FS4gl2ZdiRr4z0=</code></p>
-    </div>
   </div>
+
+  <script>
+    (async function () {
+      const versionEl = document.getElementById("latest-version");
+      const primaryBtn = document.getElementById("download-latest-btn");
+      const dmgBtn = document.getElementById("download-dmg-btn");
+      const zipBtn = document.getElementById("download-zip-btn");
+      const inlineLink = document.getElementById("releases-inline-link");
+
+      const RELEASES_BASE = "https://github.com/snehil2804/Trackpad-Control-Updates/releases";
+
+      let appcastVersion = null;
+      let appcastZipUrl = null;
+
+      try {
+        const res = await fetch("./appcast.xml", { cache: "no-store" });
+        if (res.ok) {
+          const xmlText = await res.text();
+          const doc = new DOMParser().parseFromString(xmlText, "application/xml");
+          const item = doc.querySelector("channel > item");
+          if (item) {
+            const NS = "http://www.andymatuschak.org/xml-namespaces/sparkle";
+            const shortVer = item.getElementsByTagNameNS(NS, "shortVersionString")[0]?.textContent?.trim()
+              || item.querySelector("title")?.textContent?.trim();
+            const buildVer = item.getElementsByTagNameNS(NS, "version")[0]?.textContent?.trim();
+            const enc = item.querySelector("enclosure");
+            appcastZipUrl = enc?.getAttribute("url") || null;
+            if (shortVer) {
+              appcastVersion = buildVer ? `v${shortVer} (Build ${buildVer})` : `v${shortVer}`;
+            }
+          }
+        }
+      } catch (_) {}
+
+      let releaseData = null;
+      try {
+        const apiRes = await fetch("https://api.github.com/repos/snehil2804/Trackpad-Control-Updates/releases/latest", {
+          headers: { "Accept": "application/vnd.github+json" }
+        });
+        if (apiRes.ok) {
+          releaseData = await apiRes.json();
+        }
+      } catch (_) {}
+
+      const assets = Array.isArray(releaseData?.assets) ? releaseData.assets : [];
+      const dmgAsset = assets.find((a) => typeof a.name === "string" && a.name.toLowerCase().endsWith(".dmg"));
+      const zipAsset = assets.find((a) => typeof a.name === "string" && a.name.toLowerCase().endsWith(".zip"));
+
+      const resolvedVersion = appcastVersion || (releaseData?.tag_name ? `${releaseData.tag_name}` : null);
+      const releasePageUrl = releaseData?.html_url || (resolvedVersion ? `${RELEASES_BASE}/latest` : RELEASES_BASE);
+      const primaryHref = releasePageUrl;
+      const finalZipUrl = zipAsset?.browser_download_url || appcastZipUrl;
+      const finalDmgUrl = dmgAsset?.browser_download_url || null;
+
+      if (resolvedVersion) {
+        versionEl.textContent = resolvedVersion;
+        primaryBtn.href = primaryHref;
+        inlineLink.href = primaryHref;
+
+        if (finalDmgUrl) {
+          dmgBtn.href = finalDmgUrl;
+          dmgBtn.classList.remove("hidden");
+        }
+        if (finalZipUrl) {
+          zipBtn.href = finalZipUrl;
+          zipBtn.classList.remove("hidden");
+        }
+      } else {
+        versionEl.textContent = "First release coming soon";
+        primaryBtn.href = RELEASES_BASE;
+        inlineLink.href = RELEASES_BASE;
+      }
+    })();
+  </script>
 </body>
 </html>
