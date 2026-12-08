@@ -3,6 +3,23 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Wed, 09 Dec 2026 02:56:53 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.3/Trackpad-Control-1.0.3.zip" length="4601206" type="application/octet-stream" sparkle:edSignature="4MTeAPsX9ZK/mDfvNmESnS7Z61KJkYKqEXzPp/JWBifyZRaaj2UWVw443elEVAgVbY6rJVxlAs6DQOU0szhpAw==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.3</h3>
+<ul>
+  <li><strong>Performance &amp; Smoothness:</strong> Eliminated scrolling jitter in Advanced Settings, isolated slider updates, and prevented hover/material stalls.</li>
+  <li><strong>Lower Memory Usage:</strong> Freed window and popover UI hierarchies when closed and optimized Apple Silicon M1 unified memory allocation.</li>
+  <li><strong>Simplified Navigation:</strong> Streamlined the menu-bar popover and sidebar, keeping Hardware Diagnostics &amp; Calibration under About.</li>
+  <li><strong>Updated Fresh Defaults:</strong> 10% edge zones on all four edges with One-Finger input, Strong haptics, and Five-Finger Copy Screenshot to Clipboard (existing user settings preserved).</li>
+  <li><strong>Security &amp; Reliability:</strong> Hardened URL validation, local IPC limits, and event-tap thread teardown.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Wed, 09 Dec 2026 01:09:40 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
