@@ -3,6 +3,15 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Wed, 09 Dec 2026 01:09:40 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.2/Trackpad-Control-1.0.2.zip" length="4595661" type="application/octet-stream" sparkle:edSignature="Bt4AZ0r3ZmhrnH9X+EI58Fq8JNdcWo7b8ScE5g/B+4BNH10ocOLmsCp64ospt5kfIg9js/U8FFG3UT1NEO2BCw==" />
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Tue, 08 Dec 2026 23:42:57 +0530</pubDate>
             <link>https://snehil2804.github.io/Trackpad-Control-Updates/</link>
