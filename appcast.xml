@@ -1,7 +1,16 @@
-<?xml version="1.0" standalone="yes"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Trackpad-Control</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Tue, 08 Dec 2026 23:42:57 +0530</pubDate>
+            <link>https://snehil2804.github.io/Trackpad-Control-Updates/</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.1/Trackpad-Control-1.0.1.zip" length="4423701" type="application/octet-stream" sparkle:edSignature="boEJyy2Rr97lNSOqAMxvI3+Jj4QYR752UkFcLwx4aK7K+zy0rb9SdsUvUiOmXNHjOiTO6pvLEGEqknf2nWJWCQ==" />
+        </item>
         <item>
             <title>1.0.0</title>
             <pubDate>Tue, 08 Dec 2026 22:43:09 +0530</pubDate>
@@ -9,7 +18,7 @@
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.0/Trackpad-Control-1.0.0.zip" length="4158103" type="application/octet-stream" sparkle:edSignature="6OVD/awEvGQ3RRgIT4VxDYfYdpPGbLbD4GmokjhqeeWOv/WJtq4CxlT3+9ttd7wOeJ8h1SRXB7nlL+b3HGJMDw=="/>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.0/Trackpad-Control-1.0.0.zip" length="4158103" type="application/octet-stream" sparkle:edSignature="6OVD/awEvGQ3RRgIT4VxDYfYdpPGbLbD4GmokjhqeeWOv/WJtq4CxlT3+9ttd7wOeJ8h1SRXB7nlL+b3HGJMDw==" />
         </item>
     </channel>
 </rss>
