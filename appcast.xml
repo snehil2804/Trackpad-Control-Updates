@@ -3,6 +3,22 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.4</title>
+            <pubDate>Wed, 09 Dec 2026 03:28:54 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.4/Trackpad-Control-1.0.4.zip" length="4651160" type="application/octet-stream" sparkle:edSignature="OFoDW79X6Md0NfHyQN2wJMn0aA0wrh5ayP1gunW+/1w37DZHkE5x3O0812MOegOmqCgG/7aLR3C8oOCXW90jAw==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.4</h3>
+<ul>
+  <li><strong>Continuous Haptic Strength (0–100%):</strong> Replaced fixed haptic presets with a 0–100% slider (default 100%) and Test Haptic preview mapped onto verified Apple Silicon Force Touch waveforms.</li>
+  <li><strong>Responsive UI at Every Width:</strong> Fixed Swipe Mapping and narrow-width row layouts so labels and controls stack cleanly from 30% width upward without vertical text cramping.</li>
+  <li><strong>Window Bounds &amp; No Full-Screen:</strong> Enforced 65% × 65% default size and 30% × 60% minimum size relative to the screen, with macOS full-screen mode disabled.</li>
+  <li><strong>Apple Silicon Native &amp; Safe Migration:</strong> Preserved all user preferences across schema v8 migration with Universal ARM64 + x86_64 execution and low idle memory.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Wed, 09 Dec 2026 02:56:53 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,14 +26,14 @@
             <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.3/Trackpad-Control-1.0.3.zip" length="4601206" type="application/octet-stream" sparkle:edSignature="4MTeAPsX9ZK/mDfvNmESnS7Z61KJkYKqEXzPp/JWBifyZRaaj2UWVw443elEVAgVbY6rJVxlAs6DQOU0szhpAw==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.3</h3>
-<ul>
-  <li><strong>Performance &amp; Smoothness:</strong> Eliminated scrolling jitter in Advanced Settings, isolated slider updates, and prevented hover/material stalls.</li>
-  <li><strong>Lower Memory Usage:</strong> Freed window and popover UI hierarchies when closed and optimized Apple Silicon M1 unified memory allocation.</li>
-  <li><strong>Simplified Navigation:</strong> Streamlined the menu-bar popover and sidebar, keeping Hardware Diagnostics &amp; Calibration under About.</li>
-  <li><strong>Updated Fresh Defaults:</strong> 10% edge zones on all four edges with One-Finger input, Strong haptics, and Five-Finger Copy Screenshot to Clipboard (existing user settings preserved).</li>
-  <li><strong>Security &amp; Reliability:</strong> Hardened URL validation, local IPC limits, and event-tap thread teardown.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.3&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Performance &amp;amp; Smoothness:&lt;/strong&gt; Eliminated scrolling jitter in Advanced Settings, isolated slider updates, and prevented hover/material stalls.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Lower Memory Usage:&lt;/strong&gt; Freed window and popover UI hierarchies when closed and optimized Apple Silicon M1 unified memory allocation.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Simplified Navigation:&lt;/strong&gt; Streamlined the menu-bar popover and sidebar, keeping Hardware Diagnostics &amp;amp; Calibration under About.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Updated Fresh Defaults:&lt;/strong&gt; 10% edge zones on all four edges with One-Finger input, Strong haptics, and Five-Finger Copy Screenshot to Clipboard (existing user settings preserved).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Security &amp;amp; Reliability:&lt;/strong&gt; Hardened URL validation, local IPC limits, and event-tap thread teardown.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.2</title>
