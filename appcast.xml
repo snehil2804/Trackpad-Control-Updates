@@ -3,6 +3,16 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.5</title>
+            <pubDate>Wed, 09 Dec 2026 03:33:21 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.5/Trackpad-Control-1.0.5.zip" length="4652683" type="application/octet-stream" sparkle:edSignature="R/rsXbAhpKDDUfeVLSdOQmh0ABFKEGJJ1/aWhis6zZVoeCMuL6ETlQ/KKjF0rqGKOpFW5Uu1p+fA+NJ4LUoLCg==" />
+            <description><![CDATA[<h3>What&#39;s New in Trackpad Control v1.0.5</h3><ul><li><strong>Exact Window Geometry &amp; Bounds:</strong> Enforced exact 65% &times; 65% default opening size and 30% &times; 60% minimum size relative to the screen after layout attachment, with macOS full-screen mode disabled.</li><li><strong>Continuous Haptic Strength (0–100%):</strong> 0–100% slider (default 100%) and Test Haptic preview mapped onto verified Apple Silicon Force Touch waveforms.</li><li><strong>Responsive UI at Every Width:</strong> Fixed Swipe Mapping and narrow-width row layouts so labels and controls stack cleanly from 30% width upward.</li><li><strong>Apple Silicon Native &amp; Safe Migration:</strong> Preserves all user preferences across schema v8 migration with Universal ARM64 + x86_64 execution.</li></ul>]]></description>
+        </item>
+        <item>
             <title>1.0.4</title>
             <pubDate>Wed, 09 Dec 2026 03:28:54 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,13 +20,13 @@
             <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.4/Trackpad-Control-1.0.4.zip" length="4651160" type="application/octet-stream" sparkle:edSignature="OFoDW79X6Md0NfHyQN2wJMn0aA0wrh5ayP1gunW+/1w37DZHkE5x3O0812MOegOmqCgG/7aLR3C8oOCXW90jAw==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.4</h3>
-<ul>
-  <li><strong>Continuous Haptic Strength (0–100%):</strong> Replaced fixed haptic presets with a 0–100% slider (default 100%) and Test Haptic preview mapped onto verified Apple Silicon Force Touch waveforms.</li>
-  <li><strong>Responsive UI at Every Width:</strong> Fixed Swipe Mapping and narrow-width row layouts so labels and controls stack cleanly from 30% width upward without vertical text cramping.</li>
-  <li><strong>Window Bounds &amp; No Full-Screen:</strong> Enforced 65% × 65% default size and 30% × 60% minimum size relative to the screen, with macOS full-screen mode disabled.</li>
-  <li><strong>Apple Silicon Native &amp; Safe Migration:</strong> Preserved all user preferences across schema v8 migration with Universal ARM64 + x86_64 execution and low idle memory.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.4&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Continuous Haptic Strength (0–100%):&lt;/strong&gt; Replaced fixed haptic presets with a 0–100% slider (default 100%) and Test Haptic preview mapped onto verified Apple Silicon Force Touch waveforms.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Responsive UI at Every Width:&lt;/strong&gt; Fixed Swipe Mapping and narrow-width row layouts so labels and controls stack cleanly from 30% width upward without vertical text cramping.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Window Bounds &amp;amp; No Full-Screen:&lt;/strong&gt; Enforced 65% × 65% default size and 30% × 60% minimum size relative to the screen, with macOS full-screen mode disabled.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Apple Silicon Native &amp;amp; Safe Migration:&lt;/strong&gt; Preserved all user preferences across schema v8 migration with Universal ARM64 + x86_64 execution and low idle memory.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.3</title>
