@@ -4,17 +4,16 @@
         <title>Trackpad-Control</title>
         <item>
             <title>1.0.11</title>
-            <pubDate>Wed, 09 Dec 2026 12:16:28 +0530</pubDate>
+            <pubDate>Wed, 09 Dec 2026 12:18:00 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
             <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.11/Trackpad-Control-1.0.11.zip" length="4702868" type="application/octet-stream" sparkle:edSignature="fQ3lAio0ghT7g7LOWzgrkmv/16qvhCuIhqljtWZVg59jnBsk2xQz5kml0kgydWQw0UgSn4sNUeGv0r8pBP01Cg==" />
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.11/Trackpad-Control-1.0.11.zip" length="4702868" type="application/octet-stream" sparkle:edSignature="0pQI8wAs1ceYKVkmeOKS7KHf1T70R10r7n9GlB2Zw8q//0VaVlAUG/WXla/U1pKjNe5g95Dq3VHYAlwHQl4kCQ==" />
             <description><![CDATA[<h3>What's New in Trackpad Control v1.0.11</h3>
 <ul>
-  <li><strong>Two-Finger Cursor Lock:</strong> Keeps the macOS pointer stationary during active two-finger edge gestures (including staggered release) just like one-finger edge gestures, while leaving center scrolling untouched.</li>
-  <li><strong>Ladder Haptic Slider &amp; Scrollbar Detents:</strong> 10-stop haptic ladder from Soft Detent 1 up to Strong Detent with strictly increasing Force Touch strength and notched scrollbar detents during edge scrolling.</li>
-  <li><strong>Taller Default Window:</strong> 80% screen height with 80%–85% vertical flexibility while keeping the compact 60% ± 10% width unchanged.</li>
+  <li><strong>Permanent Frosted Sidebar &amp; Tahoe Layout Fix:</strong> Replaced the collapsible split view with a permanent 226pt frosted sidebar and clean titlebar, eliminating the top blurred strip across M1–M5 MacBook Air &amp; Pro displays and preventing truncated sidebar items or accidental hiding.</li>
+  <li><strong>Diagnostics &amp; Calibration Polish:</strong> Fixed overlapping status pill labels, clamped touch circles and centroids strictly inside the trackpad box, hardened calibration sanitization, and added native Apple M5 detection.</li>
 </ul>]]></description>
         </item>
         <item>
