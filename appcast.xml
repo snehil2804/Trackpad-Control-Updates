@@ -3,6 +3,20 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Wed, 09 Dec 2026 10:33:52 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.7/Trackpad-Control-1.0.7.zip" length="4620052" type="application/octet-stream" sparkle:edSignature="hmdd6YBFbchlaaU078XrIx1BBxlrLkoBzzWpXaaj6DcNalO+RpWthAlGEzjG5nNn4YfGUabio3PkkTdpYh5CBA==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.7</h3>
+<ul>
+  <li><strong>Fixed Force Touch Haptic Feedback:</strong> Restored built-in Force Touch trackpad actuator triggering (Low / Medium / High firmware waveform patterns with AppKit fallback) so haptics reliably trigger on Test Haptic, all four edge gestures, and five-finger clicks even when running in the background.</li>
+  <li><strong>Global Haptics in General:</strong> Retained unified Low, Medium, and High configuration under General → Haptics &amp; Filtering with milestone throttling and immediate updates across all gestures.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.6</title>
             <pubDate>Wed, 09 Dec 2026 10:23:58 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,13 +24,13 @@
             <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.6/Trackpad-Control-1.0.6.zip" length="4619076" type="application/octet-stream" sparkle:edSignature="9Lm07UQnWGldMemssBh6HSs7HwzRLMf/UTsdBVWiVQsNnkhKBMsLk/no9Rx86gZTu4QzqjSnAQQ22VGtoM0sBg==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.6</h3>
-<ul>
-  <li><strong>Restricted Window Bounds (90%–110%):</strong> Standard 60% × 60% opening window dimensions with hard 90%–110% resize limits across displays and full-screen disabled.</li>
-  <li><strong>Simplified General &amp; Trackpad Zones:</strong> Streamlined General and Advanced Zone settings by removing redundant tuning/direction/corner toggles while preserving responsive internal gesture recognition and scroll isolation.</li>
-  <li><strong>Unified Global Haptics (Low / Medium / High):</strong> Centralised tactile Force Touch feedback across all edges, five-finger clicks, and Haptic Test under General → Haptics &amp; Filtering using Apple's public AppKit haptic APIs.</li>
-  <li><strong>Developer Attribution &amp; Safe Migration:</strong> Added developer attribution with external GitHub and LinkedIn links in About, and safely migrated existing user preferences without resetting exclusions or edge actions.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.6&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Restricted Window Bounds (90%–110%):&lt;/strong&gt; Standard 60% × 60% opening window dimensions with hard 90%–110% resize limits across displays and full-screen disabled.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Simplified General &amp;amp; Trackpad Zones:&lt;/strong&gt; Streamlined General and Advanced Zone settings by removing redundant tuning/direction/corner toggles while preserving responsive internal gesture recognition and scroll isolation.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Unified Global Haptics (Low / Medium / High):&lt;/strong&gt; Centralised tactile Force Touch feedback across all edges, five-finger clicks, and Haptic Test under General → Haptics &amp;amp; Filtering using Apple's public AppKit haptic APIs.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Developer Attribution &amp;amp; Safe Migration:&lt;/strong&gt; Added developer attribution with external GitHub and LinkedIn links in About, and safely migrated existing user preferences without resetting exclusions or edge actions.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.5</title>
