@@ -3,6 +3,21 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.10</title>
+            <pubDate>Wed, 09 Dec 2026 11:33:20 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.10/Trackpad-Control-1.0.10.zip" length="4673283" type="application/octet-stream" sparkle:edSignature="oiH3V8gS67dJEqEnPFc6xra5sEtibIAjz4dtWefHp6ToASxOMdLM0oOCmmCjmlMWPWvMKZshTo1KXvOWW0XLCg==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.10</h3>
+<ul>
+  <li><strong>Two-Finger Cursor Lock:</strong> Keeps the macOS pointer stationary during active two-finger edge gestures (including staggered release) just like one-finger edge gestures, while leaving center scrolling untouched.</li>
+  <li><strong>Ladder Haptic Slider &amp; Scrollbar Detents:</strong> 10-stop haptic ladder from Soft Detent 1 up to Strong Detent with strictly increasing Force Touch strength and notched scrollbar detents during edge scrolling.</li>
+  <li><strong>Taller Default Window:</strong> 80% screen height with 80%–85% vertical flexibility while keeping the compact 60% ± 10% width unchanged.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.7</title>
             <pubDate>Wed, 09 Dec 2026 10:33:52 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,11 +25,11 @@
             <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.7/Trackpad-Control-1.0.7.zip" length="4620052" type="application/octet-stream" sparkle:edSignature="hmdd6YBFbchlaaU078XrIx1BBxlrLkoBzzWpXaaj6DcNalO+RpWthAlGEzjG5nNn4YfGUabio3PkkTdpYh5CBA==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.7</h3>
-<ul>
-  <li><strong>Fixed Force Touch Haptic Feedback:</strong> Restored built-in Force Touch trackpad actuator triggering (Low / Medium / High firmware waveform patterns with AppKit fallback) so haptics reliably trigger on Test Haptic, all four edge gestures, and five-finger clicks even when running in the background.</li>
-  <li><strong>Global Haptics in General:</strong> Retained unified Low, Medium, and High configuration under General → Haptics &amp; Filtering with milestone throttling and immediate updates across all gestures.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.7&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Fixed Force Touch Haptic Feedback:&lt;/strong&gt; Restored built-in Force Touch trackpad actuator triggering (Low / Medium / High firmware waveform patterns with AppKit fallback) so haptics reliably trigger on Test Haptic, all four edge gestures, and five-finger clicks even when running in the background.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Global Haptics in General:&lt;/strong&gt; Retained unified Low, Medium, and High configuration under General → Haptics &amp;amp; Filtering with milestone throttling and immediate updates across all gestures.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.6</title>
