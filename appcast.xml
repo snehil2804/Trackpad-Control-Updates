@@ -3,6 +3,19 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.16</title>
+            <pubDate>Fri, 11 Dec 2026 01:22:49 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.16/Trackpad-Control-1.0.16.zip" length="4950174" type="application/octet-stream" sparkle:edSignature="5rBwkh69Ncv5+vvC56K44z6+I5fFyFTl0v5Z5O8PRyc9583+PAuKjAESJ1BHZBM8R00UdK7FPcJPnnh/eawyAQ==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.16</h3>
+<ul>
+  <li><strong>Default Shortcut (⌥P) &amp; Automatic Update Prompt:</strong> Changed the default global Trackpad Control toggle shortcut to ⌥P, kept automatic update checks enabled by default, and added a direct update confirmation prompt when a newer version is detected.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.15</title>
             <pubDate>Fri, 11 Dec 2026 01:11:57 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,11 +23,11 @@
             <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.15/Trackpad-Control-1.0.15.zip" length="4946437" type="application/octet-stream" sparkle:edSignature="3Qy4zeaXDDeqzCBsvM2pAq7JfYW6TrhN+xhCcB+/OtYwiaWWY8Jf2AQTb/WFlKI37ixUcV1DSxUhpwyKgIfnBA==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.15</h3>
-<ul>
-  <li><strong>Global Toggle Keyboard Shortcut (⌃⌥T):</strong> Added a customizable global keyboard shortcut under General → Keyboard Shortcut to toggle Trackpad Control ON/OFF from any app, with live status display in the menu bar popover.</li>
-  <li><strong>UI &amp; Stability Enhancements:</strong> Simplified General settings and improved background permission refresh reliability.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.15&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Global Toggle Keyboard Shortcut (⌃⌥T):&lt;/strong&gt; Added a customizable global keyboard shortcut under General → Keyboard Shortcut to toggle Trackpad Control ON/OFF from any app, with live status display in the menu bar popover.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;UI &amp;amp; Stability Enhancements:&lt;/strong&gt; Simplified General settings and improved background permission refresh reliability.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.14</title>
