@@ -3,6 +3,19 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.12</title>
+            <pubDate>Fri, 11 Dec 2026 00:27:28 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.12/Trackpad-Control-1.0.12.zip" length="4883026" type="application/octet-stream" sparkle:edSignature="7DelJJw7vbuRhQ/z9xAkwd2iIp7uBshUt1PKsxxbvRbbFHOdniRiaE54F+PmChp6IbtGW+3sWFVA1OZ+Nig9Bg==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.12</h3>
+<ul>
+  <li><strong>UI Improvements &amp; Stability Enhancements:</strong> Streamlined the 3-step Welcome &amp; Permissions setup flow, improved background reliability, and refined settings stability.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.11</title>
             <pubDate>Wed, 09 Dec 2026 12:18:00 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,11 +23,11 @@
             <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.11/Trackpad-Control-1.0.11.zip" length="4702868" type="application/octet-stream" sparkle:edSignature="0pQI8wAs1ceYKVkmeOKS7KHf1T70R10r7n9GlB2Zw8q//0VaVlAUG/WXla/U1pKjNe5g95Dq3VHYAlwHQl4kCQ==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.11</h3>
-<ul>
-  <li><strong>Permanent Frosted Sidebar &amp; Tahoe Layout Fix:</strong> Replaced the collapsible split view with a permanent 226pt frosted sidebar and clean titlebar, eliminating the top blurred strip across M1–M5 MacBook Air &amp; Pro displays and preventing truncated sidebar items or accidental hiding.</li>
-  <li><strong>Diagnostics &amp; Calibration Polish:</strong> Fixed overlapping status pill labels, clamped touch circles and centroids strictly inside the trackpad box, hardened calibration sanitization, and added native Apple M5 detection.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.11&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Permanent Frosted Sidebar &amp;amp; Tahoe Layout Fix:&lt;/strong&gt; Replaced the collapsible split view with a permanent 226pt frosted sidebar and clean titlebar, eliminating the top blurred strip across M1–M5 MacBook Air &amp;amp; Pro displays and preventing truncated sidebar items or accidental hiding.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Diagnostics &amp;amp; Calibration Polish:&lt;/strong&gt; Fixed overlapping status pill labels, clamped touch circles and centroids strictly inside the trackpad box, hardened calibration sanitization, and added native Apple M5 detection.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.10</title>
