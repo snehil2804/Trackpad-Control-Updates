@@ -3,6 +3,19 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.13</title>
+            <pubDate>Fri, 11 Dec 2026 00:34:55 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.13/Trackpad-Control-1.0.13.zip" length="4885111" type="application/octet-stream" sparkle:edSignature="oZts5DeqPfmTbjI2xZ/+Dq2kzV70Kwaq6UxQ41ktdrspgh/hCwk0m41n3x/UiQlMsaE3aLT1ev/SNFJ+d/e1AQ==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.13</h3>
+<ul>
+  <li><strong>Keychain Prompt Fix &amp; Startup Reliability:</strong> Eliminated an unnecessary macOS login keychain password prompt after reinstalling or updating the application.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.12</title>
             <pubDate>Fri, 11 Dec 2026 00:27:28 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,10 +23,10 @@
             <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.12/Trackpad-Control-1.0.12.zip" length="4883026" type="application/octet-stream" sparkle:edSignature="7DelJJw7vbuRhQ/z9xAkwd2iIp7uBshUt1PKsxxbvRbbFHOdniRiaE54F+PmChp6IbtGW+3sWFVA1OZ+Nig9Bg==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.12</h3>
-<ul>
-  <li><strong>UI Improvements &amp; Stability Enhancements:</strong> Streamlined the 3-step Welcome &amp; Permissions setup flow, improved background reliability, and refined settings stability.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.12&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;UI Improvements &amp;amp; Stability Enhancements:&lt;/strong&gt; Streamlined the 3-step Welcome &amp;amp; Permissions setup flow, improved background reliability, and refined settings stability.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.11</title>
