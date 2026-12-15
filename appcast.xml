@@ -3,6 +3,19 @@
     <channel>
         <title>Trackpad-Control</title>
         <item>
+            <title>1.0.17</title>
+            <pubDate>Tue, 15 Dec 2026 19:27:44 +0530</pubDate>
+            <link>https://snehil2804.github.io/trackpad-control/</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.17/Trackpad-Control-1.0.17.zip" length="5050546" type="application/octet-stream" sparkle:edSignature="fDWpcPXnuqBCAznFMDuaeiI3EVLDkNWBoQz/X/M1Qix1yxAA+yP/uRRx60LD96gi0y0F6y4lJaUxpYxjO2FxBw==" />
+            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.17</h3>
+<ul>
+  <li><strong>Menu Bar Popover Redesign:</strong> Replaced technical edge labels with dynamic operation-based SF Symbols, clean action names, and subtle native hover and trigger animations.</li>
+</ul>]]></description>
+        </item>
+        <item>
             <title>1.0.16</title>
             <pubDate>Fri, 11 Dec 2026 01:22:49 +0530</pubDate>
             <link>https://snehil2804.github.io/trackpad-control/</link>
@@ -10,10 +23,10 @@
             <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/snehil2804/Trackpad-Control-Updates/releases/download/v1.0.16/Trackpad-Control-1.0.16.zip" length="4950174" type="application/octet-stream" sparkle:edSignature="5rBwkh69Ncv5+vvC56K44z6+I5fFyFTl0v5Z5O8PRyc9583+PAuKjAESJ1BHZBM8R00UdK7FPcJPnnh/eawyAQ==" />
-            <description><![CDATA[<h3>What's New in Trackpad Control v1.0.16</h3>
-<ul>
-  <li><strong>Default Shortcut (⌥P) &amp; Automatic Update Prompt:</strong> Changed the default global Trackpad Control toggle shortcut to ⌥P, kept automatic update checks enabled by default, and added a direct update confirmation prompt when a newer version is detected.</li>
-</ul>]]></description>
+            <description>&lt;h3&gt;What's New in Trackpad Control v1.0.16&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Default Shortcut (⌥P) &amp;amp; Automatic Update Prompt:&lt;/strong&gt; Changed the default global Trackpad Control toggle shortcut to ⌥P, kept automatic update checks enabled by default, and added a direct update confirmation prompt when a newer version is detected.&lt;/li&gt;
+&lt;/ul&gt;</description>
         </item>
         <item>
             <title>1.0.15</title>
